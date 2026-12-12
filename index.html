@@ -79,22 +79,19 @@ nav a,.flip{font:1.3rem 'Patrick Hand',cursive}
 .sketch-cover{min-height:530px}.cover-heading h1{font-size:min(21vw,12svh)}.cover-heading p{max-width:275px}.cover-top>div{display:grid;gap:6px;text-align:right}.cover-top button{text-align:right}.cover-top{gap:6px}.cover-bottom{padding:12px 0 18px;display:grid;justify-items:center;gap:0}.cover-bottom .primary-link{width:min(84vw,350px);text-align:center}.cover-aside{display:none}.cover-top>span{font-size:21px}.scene-caption{bottom:7%}
 }
 @media(max-height:540px) and (orientation:landscape){.sketch-cover{min-height:340px;grid-template-columns:40% 60%;grid-template-rows:auto 1fr auto}.cover-top{grid-column:1/-1;padding:5px 3%}.cover-scene{grid-column:2;grid-row:2/4}.cover-heading{align-self:center}.cover-heading h1{font-size:9vw}.cover-heading p,.cover-heading .eyebrow,.cover-aside{display:none}.cover-bottom{display:grid;gap:0;justify-items:center}.cover-bottom .primary-link{width:auto}.scene-caption{font-size:17px}.cover-top>div{display:flex;max-width:none}}
+
+#flight{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.cover-scene .scene-art{filter:none;opacity:1}
+#replay-intro{display:block!important}
+.cover-top .motion-switch{display:block!important;min-width:65px}
+.cover-top>div{align-items:center}
+html:has(#cover:target){scroll-behavior:auto}
+@media(max-width:600px){.wordmark{font-size:20px}nav{gap:10px}nav a{font-size:16px}#notebook-header{flex-wrap:wrap}}
 </style></head><body><a href="#main" class="skip">Skip to content</a><section class="sketch-cover" id="cover" aria-labelledby="cover-title">
-<div class="cover-top"><span>Owen’s sketchbook</span><div><button class="motion-switch" type="button" aria-pressed="false">Pause drawing</button><a href="#projects">Projects</a></div></div>
+<div class="cover-top"><span>Owen’s sketchbook</span><div><button class="motion-switch" type="button" aria-pressed="false">Pause</button><a href="#projects">Projects</a></div></div>
 <div class="cover-heading"><span class="eyebrow">People, places & things that stay</span><h1 id="cover-title">Owen <em>Liao.</em></h1><p>A few thoughts. A few projects. A work in progress.</p></div>
-<div class="cover-scene"><img class="scene-art" src="assets/sketch-cover.webp" alt="Anime-inspired pencil and watercolor illustration of a quiet coastal train platform at dusk" width="1672" height="941" fetchpriority="high"><svg class="film" viewBox="0 0 1672 941" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-<defs><radialGradient id="soft"><stop offset="0.58" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
-<mask id="wash"><g fill="url(#soft)"><ellipse cx="610" cy="585" rx="0" ry="0"/><ellipse cx="1150" cy="380" rx="0" ry="0"/><ellipse cx="195" cy="340" rx="0" ry="0"/></g></mask></defs>
-<image href="assets/sketch-cover.webp" width="1672" height="941" mask="url(#wash)"/>
-<g id="traces" stroke="#394969" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
-<path pathLength="1" stroke-dasharray="1" d="M48 542 Q109 544 162 551 L236 540 282 540 319 529 342 538 387 521 427 533 460 530 504 541 554 543 584 554 631 566 663 580 695 586 734 585 769 594 797 593 823 610 851 618"/>
-<path pathLength="1" stroke-dasharray="1" d="M807 601 Q1080 596 1536 600"/>
-<path pathLength="1" stroke-dasharray="1" d="M1338 192 Q1120 260 809 309 Q593 365 498 382 L245 485"/>
-<path pathLength="1" stroke-dasharray="1" d="M245 500 L488 444 Q718 396 821 348 L1414 126"/>
-<path pathLength="1" stroke-dasharray="1" d="M1472 394 Q1398 406 1379 384 Q1342 400 1306 372 Q1286 359 1309 338 Q1328 302 1281 296 Q1255 258 1211 280 Q1180 253 1152 283 Q1107 277 1098 319 Q1037 319 1024 355 Q984 346 963 388 Q911 372 890 411 Q847 410 821 444 Q795 466 741 477"/>
-<path pathLength="1" stroke-dasharray="1" d="M735 487 Q857 489 916 478 L1004 479 Q1089 473 1161 485 L1302 477"/>
-</g><g class="nib"><path d="M0 0 L6 -21 L57 -82 L72 -69 L20 -8 Z" fill="#d1ddf5" stroke="#365bc2" stroke-width="2"/><path d="M0 0 L6 -21 L20 -8 Z" fill="#d6b98c"/><path d="M0 0 L2 -7 L7 -3 Z" fill="#252c40"/><path d="M52 -77 L62 -87 Q66 -91 70 -87 L77 -80 Q81 -76 77 -72 L67 -62" fill="#dfbacb" stroke="#365bc2" stroke-width="2"/><path d="M12 -16 L63 -76" fill="none" stroke="#365bc2"/></g></svg><span class="petal p1" aria-hidden="true"></span><span class="petal p2" aria-hidden="true"></span><span class="petal p3" aria-hidden="true"></span><span class="scene-caption">Some ordinary days become the ones we remember.</span></div>
-<div class="cover-bottom"><a class="primary-link" href="#main">Learn more</a><button id="replay-intro" type="button">Replay the drawing</button><span class="cover-aside">Leave a little room for wonder.</span></div></section><header id="notebook-header"><a href="#cover" class="wordmark">Owen Liao</a><nav aria-label="Main navigation"><a href="#writing">Writing</a><a href="#projects">Projects</a><a href="#about">About</a></nav></header><main id="main" tabindex="-1">
+<div class="cover-scene"><img class="scene-art" src="assets/sketch-cover.webp" alt="Anime-inspired pencil and watercolor illustration of a quiet coastal train platform at dusk" width="1672" height="941" fetchpriority="high"><canvas id="flight" aria-hidden="true"></canvas><span class="scene-caption">Some ordinary days become the ones we remember.</span></div>
+<div class="cover-bottom"><a class="primary-link" href="#main">Learn more</a><button id="replay-intro" type="button">Play animation</button><span class="cover-aside">Leave a little room for wonder.</span></div></section><header id="notebook-header"><a href="#cover" class="wordmark">Owen Liao · Cover</a><nav aria-label="Main navigation"><a href="#writing">Writing</a><a href="#projects">Projects</a><a href="#about">About</a></nav></header><main id="main" tabindex="-1">
 <section class="hero" aria-labelledby="intro-title">
 <div class="intro-copy"><span class="eyebrow">Inside the sketchbook</span><h2 id="intro-title" class="name-heading">A little <em>about me.</em></h2><p class="intro-line">Interested in people.<br>And the things that <span class="ink-underline">stay with them.</span></p><p class="intro-description">I write about ordinary moments, build things that make information clearer, and keep more memories than I know what to do with.</p><div class="intro-links"><a class="primary-link" href="#writing">Read the essays</a><a href="#about">A little about me</a></div></div>
 <div class="note-stack"><span class="hand-note">a few things I keep</span><div class="stack-back" aria-hidden="true"></div><article class="intro-note"><div class="note-top"><span class="label">From my notebook</span><span class="note-star" aria-hidden="true">*</span></div><div class="note-content" aria-live="polite"><span class="note-tag" id="note-tag">On memory</span><h2 id="note-title">Some things<br>stay with you.</h2><p id="note-text">Old photos. Forgotten conversations. An ordinary night that only became important later.</p></div><div class="note-bottom"><span id="note-count" class="note-count">1 / 3</span><button id="next-note" type="button">Turn the note <span aria-hidden="true">+</span></button></div></article><span class="under-note">Usually the ordinary moments.</span></div>
@@ -113,37 +110,85 @@ const turnButton=document.getElementById('next-note');
 turnButton.addEventListener('click',()=>{noteIndex=(noteIndex+1)%notes.length;const note=notes[noteIndex];document.getElementById('note-tag').textContent=note.tag;document.getElementById('note-title').innerHTML=note.title;document.getElementById('note-text').textContent=note.text;document.getElementById('note-count').textContent=`${noteIndex+1} / ${notes.length}`;const content=document.querySelector('.note-content');content.classList.remove('turning');void content.offsetWidth;content.classList.add('turning');});
 
 const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
-const cover=document.querySelector('#cover'),scene=cover.querySelector('.cover-scene'),pause=cover.querySelector('.motion-switch'),replay=cover.querySelector('#replay-intro'),tip=scene.querySelector('.nib'),ink=scene.querySelector('#traces'),caption=scene.querySelector('.scene-caption');
-const strokes=[...ink.children], pools=[...scene.querySelectorAll('ellipse')], petals=[...scene.querySelectorAll('.petal')];
-const clamp=x=>Math.max(0,Math.min(1,x)),ease=x=>clamp(x)**2*(3-2*clamp(x));
-let frame,elapsed=0,last=0,paused=false;
-function render(t){const sceneWidth=scene.clientWidth,sceneHeight=scene.clientHeight;
- const stage=t/620;
- strokes.forEach((path,i)=>{
- const u=clamp(stage-i),v=.55*u+.45*ease(u);
- path.style.strokeDashoffset=1-v;
- if(stage>=i&&stage<i+1){
- const pt=path.getPointAtLength(path.getTotalLength()*v);
- tip.setAttribute('transform','translate('+pt.x+' '+pt.y+') rotate('+Math.sin(t*.012)*3+')');
- tip.style.opacity=clamp(Math.min(u,1-u)*12);
- }
- });
- ink.style.opacity=1-ease((t-3000)/1250);
- if(stage>=strokes.length)tip.style.opacity=0;
- pools.forEach((p,i)=>{let v=ease((t-700-i*750)/2700);p.setAttribute('rx',v*1580);p.setAttribute('ry',v*1150)});
- caption.style.opacity=ease((t-3900)/950);
- petals.forEach((p,i)=>{let v=clamp((t-1550-i*450)/2700);p.style.opacity=.85*Math.sin(Math.PI*v);p.style.transform='translate('+(sceneWidth*(v*.45+.045*Math.sin(8*v+i)))+'px,'+v*sceneHeight*.74+'px) rotate('+v*360+'deg)'});
+const cover=document.querySelector('#cover'),scene=cover.querySelector('.cover-scene'),pause=cover.querySelector('.motion-switch'),replay=cover.querySelector('#replay-intro'),caption=scene.querySelector('.scene-caption'),art=scene.querySelector('img'),canvas=document.querySelector('#flight'),c=canvas.getContext('2d');
+const clamp=x=>Math.max(0,Math.min(1,x)),ease=x=>clamp(x)**2*(3-2*clamp(x)),pi=Math.PI;
+let w,h,d,frame,elapsed=0,last=null,paused=false,active=false,ready=false;
+const paper=[[-24,3],[-52,-27],[56,0],[-49,27],[-24,3]], folds=[[-24,3],[56,0],[-16,12],[-28,36],[-24,3]];
+function line(points,fill,stroke='#293f69',width=1.7){
+ c.beginPath();for(const [x,y] of points)c.lineTo(x,y);
+ if(fill){c.fillStyle=fill;c.fill()}c.strokeStyle=stroke;c.lineWidth=width;c.stroke()
 }
-function finish(){cancelAnimationFrame(frame);scene.classList.remove('painting');caption.style.opacity=1;petals.forEach(p=>p.style.opacity=0);pause.style.visibility='hidden'}
-function tick(now){if(last)elapsed+=now-last;last=now;if(elapsed>=5050)return finish();render(elapsed);frame=requestAnimationFrame(tick)}
-function start(){finish();if(reduced.matches||!cover.offsetWidth)return;elapsed=last=0;paused=false;pause.style.visibility='visible';pause.textContent='Pause drawing';pause.setAttribute('aria-pressed','false');scene.classList.add('painting');render(0);frame=requestAnimationFrame(tick)}
-pause.onclick=()=>{paused=!paused;pause.textContent=paused?'Resume drawing':'Pause drawing';pause.setAttribute('aria-pressed',paused);cancelAnimationFrame(frame);last=0;if(!paused)frame=requestAnimationFrame(tick)};
+function drawLine(points,u){
+ let lengths=points.slice(1).map(([x,y],i)=>Math.hypot(x-points[i][0],y-points[i][1])),left=u*lengths.reduce((a,b)=>a+b,0),out=[points[0]];
+ for(let i=0;i<lengths.length;i++){const a=points[i],b=points[i+1],k=clamp(left/lengths[i]);out.push(a.map((x,j)=>x+(b[j]-x)*k));left-=lengths[i];if(left<=0)break}
+ line(out);return out.at(-1)
+}
+function pencil([x,y],t){
+ c.save();c.translate(x,y);c.rotate(.7+.05*Math.sin(t*10));c.shadowColor='#30295044';c.shadowBlur=5;c.shadowOffsetY=3;
+ line([[-7,-112],[7,-112],[7,-21],[0,0],[-7,-21],[-7,-112]],'#f2ce91');
+ c.shadowBlur=c.shadowOffsetY=0;line([[-7,-22],[-7,-102],[7,-102],[7,-22],[0,-24],[-7,-22]],'#6c85c2');line([[-3,-99],[-3,-25]],null,'#bdcdf2',3);
+ line([[-7,-105],[-7,-115],[7,-115],[7,-105],[-7,-105]],'#f1a79a');line([[-3,-8],[0,0],[3,-8],[-3,-8]],'#293f69');c.restore()
+}
+function flight(u){
+ const x=w*(.23+.94*u)+Math.min(w*.10,h*.34)*Math.sin(2*pi*u);
+ const y=h*(.5-.19*Math.sin(pi*u*2)+.09*Math.sin(pi*u*3)-.22*u);
+ return [x,y]
+}
+function paint(t){
+ c.clearRect(0,0,w,h);c.lineCap=c.lineJoin='round';
+ const color=ease((t-1.2)/2.7);
+ art.style.opacity=.24+.76*color;art.style.filter=color===1?'none':'grayscale('+(1-color)+')';
+ caption.style.opacity=ease((t-4.25)/1.1);
+ const u=ease((t-1.75)/3.8),[x,y]=flight(u),[nx,ny]=flight(u+.001);
+ c.save();c.globalAlpha=.75*ease(u*7)*(1-ease((u-.67)*3));c.setLineDash([5,7]);
+ const trail=[];for(let j=0;j<=100;j++)trail.push(flight(u*j/100));line(trail,null,'#273e6e',1.5);c.restore();
+ c.save();c.translate(x,y);c.rotate(-.16+(Math.atan2(ny-y,nx-x)+.16)*ease(u*8));
+ const scale=Math.min(1.25,w/500,h/285)*(1+.18*Math.sin(pi*u)-.65*u);c.scale(scale,scale);
+ const a=drawLine(paper,ease(t/1.08)),b=drawLine(folds,ease((t-1.08)/.64));
+ c.save();c.globalAlpha=ease((t-1.37)/.45);
+ line(paper,'#fffdf4');line([[-49,27],[56,0],[-24,3],[-49,27]],'#d3def9');line(folds,'#99afdd');line([[-24,3],[-16,12],[56,0]],'#eef2ff');c.restore();
+ if(t<2){c.globalAlpha=1-ease((t-1.67)/.32);pencil(t<1.08?a:b,t)}c.restore();
+ for(let i=0;i<4;i++){
+ const r=(t-2.1-i*.17)/4.1;if(r<0||r>1)continue;
+ c.save();c.translate(w*(.97-.68*r)+i*23,h*(.26+.05*Math.sin(4*r+i*.6))+i*9);
+ c.globalAlpha=.77*Math.sin(pi*r);const wing=6*Math.sin(11*t-i*2);
+ c.beginPath();c.moveTo(-10,wing);c.quadraticCurveTo(-4,wing-3,0,1);c.quadraticCurveTo(4,wing-3,10,wing);c.strokeStyle='#354667';c.lineWidth=1.6;c.stroke();c.restore()
+ }
+ for(let i=0;i<10;i++){
+ const r=(t-.8-i*.19)/3.9;if(r<=0||r>=1)continue;
+ c.save();c.translate(w*((i*.171)%1+.22*r)+24*Math.sin(r*7+i),h*r);c.rotate(6*r+i);c.scale(.55+i%3*.25,Math.cos(r*10+i));c.globalAlpha=.9*Math.sin(pi*r);c.beginPath();c.moveTo(-10,0);c.bezierCurveTo(-3,-8,7,-5,10,0);c.bezierCurveTo(6,6,-5,6,-10,0);c.fillStyle='#ffe0dc';c.fill();c.strokeStyle='#b37879';c.lineWidth=.7;c.stroke();c.restore()
+ }
+}
+function size(){
+ w=scene.clientWidth;h=scene.clientHeight;d=Math.min(devicePixelRatio,2,2200/Math.max(1,w));
+ canvas.width=Math.round(w*d);canvas.height=Math.round(h*d);c.setTransform(d,0,0,d,0,0);
+ if(active)paint(elapsed)
+}
+function stop(){
+ active=false;cancelAnimationFrame(frame);c.clearRect(0,0,w,h);art.style.opacity=caption.style.opacity=1;art.style.filter='none';pause.style.visibility='hidden'
+}
+function tick(now){
+ if(!active||paused||document.hidden)return;
+ if(last!==null)elapsed+=Math.min(50,now-last)/1000;last=now;
+ if(elapsed>=6.7)return stop();paint(elapsed);frame=requestAnimationFrame(tick)
+}
+function resume(){cancelAnimationFrame(frame);last=null;if(active&&!paused&&!document.hidden)frame=requestAnimationFrame(tick)}
+function start(){
+ stop();if(!cover.offsetWidth)return;
+ elapsed=0;paused=false;active=true;replay.textContent='Replay animation';pause.style.visibility='visible';pause.textContent='Pause';pause.setAttribute('aria-pressed','false');size();resume()
+}
+pause.onclick=()=>{paused=!paused;pause.textContent=paused?'Resume':'Pause';pause.setAttribute('aria-pressed',paused);resume()};
 replay.onclick=start;
-function route(){if(cover.offsetWidth){window.scrollTo({top:0,behavior:'instant'});start()}else{finish();if(location.hash==='#main')window.scrollTo({top:0,behavior:'instant'})}}
-window.addEventListener('hashchange',route);reduced.addEventListener('change',route);
-scene.querySelector('img').decode().then(route,finish);
+function route(){stop();if(cover.offsetWidth){window.scrollTo({top:0,behavior:'instant'});if(ready&&!reduced.matches)start()}else if(location.hash==='#main')window.scrollTo({top:0,behavior:'instant'})}
+new ResizeObserver(size).observe(scene);
+window.addEventListener('hashchange',route);document.addEventListener('visibilitychange',resume);
+window.addEventListener('pageshow',e=>{if(e.persisted)route()});reduced.addEventListener('change',route);
+pause.style.visibility='hidden';
+function loaded(){ready=true;if(!active)route()}
+if(art.complete)loaded();else{art.addEventListener('load',loaded);art.addEventListener('error',loaded)}
 document.querySelectorAll('.flip').forEach(btn=>btn.onclick=()=>{const shot=btn.previousElementSibling,on=shot.classList.toggle('flipped');btn.textContent=on?'See the photo':'Read the back';btn.setAttribute('aria-pressed',on);shot.querySelector('.back').setAttribute('aria-hidden',!on);shot.setAttribute('aria-label',(on?shot.querySelector('.back').textContent+' ':'')+'Explore '+btn.nextElementSibling.textContent)});
 if('IntersectionObserver' in window&&!reduced.matches){const reveals=document.querySelectorAll('.notebook-page,.project,.memory');const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('is-visible');observer.unobserve(entry.target)}})},{threshold:.08});reveals.forEach(el=>{el.classList.add('reveal-ready');observer.observe(el)});}
 document.querySelectorAll('details').forEach(detail=>{const summary=detail.querySelector('summary');const fold=detail.querySelector('.essay-fold');let transition=null;summary.addEventListener('click',event=>{if(reduced.matches||document.body.classList.contains('motion-paused'))return;event.preventDefault();if(transition){transition.reverse();return;}const closing=detail.open;if(!closing)detail.open=true;const height=fold.scrollHeight;transition=fold.animate([{height:closing?height+'px':'0px',opacity:closing?1:0},{height:closing?'0px':height+'px',opacity:closing?0:1}],{duration:360,easing:'cubic-bezier(.2,.8,.2,1)'});summary.setAttribute('aria-expanded',String(!closing));transition.onfinish=()=>{detail.open=transition.playbackRate<0?closing:!closing;transition=null;summary.removeAttribute('aria-expanded');};});});
 </script></body></html>
+
 
